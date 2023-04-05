@@ -1,2 +1,1 @@
-Welcome to the the-web-is-for-everyone-control-flow wiki!
-inhoudsopgave
+Welkom op mijn wiki. Bekijk [hier](https://github.com/Demivdm/the-web-is-for-everyone-control-flow/wiki/Control-flow) de control flow van de plant swap pagina.
