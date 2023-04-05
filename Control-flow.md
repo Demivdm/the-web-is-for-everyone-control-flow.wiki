@@ -2,7 +2,7 @@
 
 Zowel de control flow als de sitemap heb ik geschets in figma. Tijdens de talk van joost heb ik in mijn schrift geschetst om een idee te krijgen van waar welke pagina zit. En wat de stappen in mijn control flow zijn. Hieronder zie je een afbeelding van mijn aantekeningen en de eerste schetsen.
 
-FOTO VAN NOTITIES UPLOADEN
+![WhatsApp Image 2023-04-05 at 16 07 31](https://user-images.githubusercontent.com/112861166/230124506-8bcb1014-a452-4a3e-9dec-e4c4efea5a49.jpeg)
 
 ## Control flow
 
